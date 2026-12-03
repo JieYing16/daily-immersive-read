@@ -1,6 +1,98 @@
 {
- "generated": "2026-11-12T20:05:06",
+ "generated": "2026-12-03T10:13:43",
  "days": [
+  {
+   "date": "2026-12-03",
+   "label": "Thursday, 3 December 2026",
+   "entries": [
+    {
+     "id": "2026-12-03-ai-technology",
+     "topic": "AI Technology",
+     "title": "Nvidia and SpaceX Plan AI Computers in Orbit",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li><strong>Nvidia</strong> and <strong>SpaceX</strong> unveiled <strong>Kyber Galaxy</strong>, an AI computing system built to run inside <strong>data centers in space</strong> (satellites that do heavy computing in orbit).</li>\n<li>Each unit links <strong>72 Rubin GPUs</strong> (chips that do AI maths) and <strong>36 Vera CPUs</strong> (general-purpose processors) in a compact design hardened against space radiation.</li>\n<li>Nvidia says it matches the computing power of its ground-based version in about <strong>one-third of the space</strong>.</li>\n<li>Because there is no air in space to carry heat away, the system uses <strong>liquid-cooling loops</strong> and fold-out <strong>radiators</strong> that shed heat directly into space.</li>\n<li>The first system is planned to launch in <strong>2027</strong>. The idea is that orbiting computers can run on constant <strong>solar power</strong> and process satellite images where they are collected, but the first launch is a test, not proof the business works.</li>\n</ul>",
+     "whyHtml": "AI's hunger for electricity and land is pushing companies to look beyond Earth, and this is one of the first concrete hardware steps toward computing in orbit.",
+     "noteHtml": "",
+     "sourceHtml": "Source: CNBC (via The Neuron), December 1, 2026"
+    },
+    {
+     "id": "2026-12-03-geopolitics",
+     "topic": "Geopolitics",
+     "title": "Hormuz Standoff Raises Fresh US-Iran War Fears",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>The <strong>Strait of Hormuz</strong>, the narrow sea route that normally carries about a fifth of the world's oil, has been largely shut since <strong>March</strong>, when the US and Israel launched attacks on Iran. The US now runs a <strong>naval blockade</strong> (warships stopping ships going to or from Iran).</li>\n<li>On <strong>December 1</strong>, Iran's <strong>Revolutionary Guards</strong> (IRGC, Iran's elite military force) said they will <strong>soon act to break the blockade</strong>, according to Reuters.</li>\n<li>The Wall Street Journal reports the IRGC may widen its targets to include <strong>tugboats</strong> that help ships through the strait, not just tankers and cargo vessels.</li>\n<li><strong>Donald Trump</strong> said the US is not seeking \"an agreement\" with Iran, yet AP reports he <strong>refused</strong> Israeli PM <strong>Benjamin Netanyahu's</strong> request this week for permission to strike Iran.</li>\n<li>The closure has already cut global supplies of <strong>oil, gas, fertilizer and helium</strong>.</li>\n</ul>",
+     "whyHtml": "Any clash at Hormuz could restart a wider war and push up fuel and food prices worldwide.",
+     "noteHtml": "",
+     "sourceHtml": "Source: Foreign Exchanges (citing Reuters, AP, WSJ), December 2, 2026"
+    },
+    {
+     "id": "2026-12-03-environment",
+     "topic": "Environment",
+     "title": "COP31 Ends in Deadlock Over Fossil Fuels",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>The UN climate summit <strong>COP31</strong> in <strong>Antalya, Türkiye</strong> ended on <strong>November 22</strong>, two days late, <strong>without a final agreement</strong>, making it the longest COP ever.</li>\n<li>The sticking point was <strong>fossil fuels</strong>: a first draft called for \"accelerated action to phase out fossil fuels,\" but that line was later deleted.</li>\n<li>The <strong>EU</strong> and a coalition led by <strong>France</strong> and <strong>Panama</strong> (with countries from Africa, Latin America and the Pacific) rejected the weaker text, while oil producers such as <strong>Saudi Arabia</strong> opposed stronger wording.</li>\n<li>COP decisions need <strong>every country to agree</strong>, so the president, <strong>Murat Kurum</strong>, said the decisions were \"not adopted.\" Targets on electricity supplying over a third of world energy by <strong>2035</strong> fell with them.</li>\n<li>The <strong>US</strong> sent no delegation for the second year in a row. Current national plans point to just over <strong>2.5°C</strong> of warming, well above the Paris goal of 1.5°C.</li>\n</ul>",
+     "whyHtml": "Without a shared deal, cutting emissions now depends more on individual countries and markets than on global agreements.",
+     "noteHtml": "",
+     "sourceHtml": "Source: CBS News, November 22, 2026"
+    },
+    {
+     "id": "2026-12-03-economics",
+     "topic": "Economics",
+     "title": "Fed Expected to Raise Rates on December 9",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>The <strong>Federal Reserve</strong> (the US central bank) is widely expected to <strong>raise interest rates</strong> at its <strong>December 9</strong> meeting, a move markets have largely \"priced in.\"</li>\n<li>Its key rate currently sits at <strong>3.75%-4.00%</strong>. Investors see <strong>one to three more hikes</strong> in 2027 as the most likely path.</li>\n<li>The reason is stubborn inflation: the <strong>PCE price index</strong>, the Fed's preferred measure of price rises, was up <strong>3.8%</strong> from a year earlier in October, nearly double the <strong>2%</strong> target.</li>\n<li>The economy itself looks solid: <strong>unemployment</strong> is about <strong>4.1%</strong> and third-quarter growth (GDP) was estimated at <strong>4.3%</strong>.</li>\n<li>One bright spot: <strong>oil prices</strong> fell from above <strong>$100</strong> to near <strong>$80</strong> a barrel in November. The next consumer price (CPI) report lands on <strong>December 10</strong>, the day after the Fed decides.</li>\n</ul>",
+     "whyHtml": "Higher rates make borrowing for homes, cars and businesses more expensive, slowing spending to bring prices under control.",
+     "noteHtml": "",
+     "sourceHtml": "Source: Forbes, November 30, 2026"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-21",
+   "label": "Saturday, 21 November 2026",
+   "entries": [
+    {
+     "id": "2026-11-21-ai-technology",
+     "topic": "AI Technology",
+     "title": "Anthropic's Record IPO Values It Near $1.5 Trillion",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li><strong>Anthropic</strong>, the AI company behind the Claude models, made its stock market debut this week in what reports call a <strong>record IPO</strong> (initial public offering, its first sale of shares to the public).</li>\n<li>According to <strong>Semafor</strong>, the IPO raised <strong>$81.3 billion</strong> by selling <strong>980 million shares</strong>, plus another <strong>$26 billion</strong> in private funding, for <strong>$107.3 billion</strong> in total.</li>\n<li>The offering valued the company at roughly <strong>$1.5 trillion</strong> before trading began.</li>\n<li>The windfall created thousands of new millionaires and several billionaires among staff and early backers.</li>\n<li>Rival <strong>OpenAI</strong> has pushed its own listing to next year. Earlier this month Anthropic reported nearly <strong>$17 billion</strong> in quarterly revenue.</li>\n</ul>",
+     "whyHtml": "Ordinary investors can now buy into a leading AI lab directly, and the big question shifts to whether its sales can grow fast enough to justify such a huge price tag and its heavy computing costs.",
+     "noteHtml": "",
+     "sourceHtml": "Source: The Neuron (citing Semafor), November 20, 2026"
+    },
+    {
+     "id": "2026-11-21-geopolitics",
+     "topic": "Geopolitics",
+     "title": "Trump, Xi and Putin Hold First Three-Way Summit",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>On <strong>November 19</strong>, <strong>Donald Trump</strong>, <strong>Xi Jinping</strong> and <strong>Vladimir Putin</strong> met together for the first time, on the sidelines of the <strong>APEC</strong> summit in <strong>Shenzhen, China</strong>.</li>\n<li>The talks lasted just over an hour and ended with a joint <strong>\"peace declaration.\"</strong></li>\n<li>The three pledged stable energy flows and a dialogue on <strong>reducing nuclear risks</strong> and stopping the spread of nuclear weapons. There was no concrete arms-control deal; the last US-Russia nuclear treaty, <strong>New START</strong>, expired earlier this year.</li>\n<li>Trump said Xi agreed the <strong>Strait of Hormuz</strong> must stay open and <strong>Iran</strong> must not get nuclear weapons. The Kremlin said <strong>Ukraine</strong> was not the main topic, and no progress on the war was announced.</li>\n<li>The day before, Xi called China-Russia ties \"firm as a mountain.\"</li>\n</ul>",
+     "whyHtml": "The three biggest nuclear powers talking together is a symbolic first, but without firm commitments the meeting is more about tone than real change.",
+     "noteHtml": "",
+     "sourceHtml": "Source: Al Jazeera, November 19, 2026"
+    },
+    {
+     "id": "2026-11-21-environment",
+     "topic": "Environment",
+     "title": "COP31 Draft Drops Fossil Fuel Phase-Out Language",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>On <strong>November 19</strong>, negotiators at <strong>COP31</strong> in <strong>Antalya, Türkiye</strong> released a revised, shorter draft of the summit's main decision (the \"cover decision\"), cut from <strong>144</strong> to <strong>80</strong> paragraphs.</li>\n<li>It removed all references to <strong>transitioning away from fossil fuels</strong>, the headline promise from COP28 in 2023.</li>\n<li>It kept a new goal to raise <strong>electricity's share</strong> of global energy use to <strong>35% by 2035</strong> (\"35 by 35\"), backed by the EU but opposed by India and other developing countries.</li>\n<li>A <strong>$120 billion-a-year</strong> adaptation finance target was replaced by a vaguer call to <strong>triple</strong> adaptation funding, with no dollar figure.</li>\n<li>Campaign groups criticised the draft, and <strong>Panama</strong> threatened to block agreement. The talks were due to close on <strong>November 20</strong>.</li>\n</ul>",
+     "whyHtml": "Whether the final deal names fossil fuels and puts a number on help for vulnerable countries shows how serious governments are about cutting emissions.",
+     "noteHtml": "<p><strong>Jargon note:</strong> <em>Adaptation finance</em> is money to help communities cope with climate impacts, such as building flood defences.</p>",
+     "sourceHtml": "Source: Down To Earth, November 19, 2026"
+    },
+    {
+     "id": "2026-11-21-economics",
+     "topic": "Economics",
+     "title": "Fed Minutes Signal More Interest Rate Hikes Ahead",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>Minutes (official notes) from the <strong>Federal Reserve's</strong> October 27-28 meeting, released on <strong>November 18</strong>, showed <strong>almost all</strong> officials think further rate hikes are likely needed.</li>\n<li>Rates were held at <strong>3.75%-4.00%</strong> in October, but two officials voted for a hike, and a couple said a bigger move could come in <strong>December</strong> if inflation stays high.</li>\n<li>Fed Governor <strong>Christopher Waller</strong> went further, calling for a <strong>0.5 percentage point</strong> hike, worried that <strong>3% inflation</strong> is becoming normal.</li>\n<li>The minutes also flagged rising <strong>AI-related borrowing</strong> as a risk to financial stability.</li>\n<li>Markets reacted: the <strong>10-year Treasury yield</strong> closed near <strong>5.07%</strong>, the Dow fell <strong>1.1%</strong>, and gold dropped about <strong>3%</strong> to around <strong>$3,727</strong> an ounce. October retail sales grew just <strong>0.2%</strong>, down from 0.8% in September.</li>\n</ul>",
+     "whyHtml": "Higher interest rates make mortgages, car loans and business borrowing more expensive, which can cool inflation but also slow the economy.",
+     "noteHtml": "",
+     "sourceHtml": "Source: 1Trader and investingLive, November 18, 2026"
+    }
+   ]
+  },
   {
    "date": "2026-11-12",
    "label": "Thursday, 12 November 2026",

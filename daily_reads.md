@@ -1,5 +1,127 @@
 # Daily Immersive Read Log
 
+## 2026-12-03
+
+### Topic: AI Technology
+
+**Nvidia and SpaceX Plan AI Computers in Orbit**
+
+- **Nvidia** and **SpaceX** unveiled **Kyber Galaxy**, an AI computing system built to run inside **data centers in space** (satellites that do heavy computing in orbit).
+- Each unit links **72 Rubin GPUs** (chips that do AI maths) and **36 Vera CPUs** (general-purpose processors) in a compact design hardened against space radiation.
+- Nvidia says it matches the computing power of its ground-based version in about **one-third of the space**.
+- Because there is no air in space to carry heat away, the system uses **liquid-cooling loops** and fold-out **radiators** that shed heat directly into space.
+- The first system is planned to launch in **2027**. The idea is that orbiting computers can run on constant **solar power** and process satellite images where they are collected, but the first launch is a test, not proof the business works.
+
+**Why it matters:** AI's hunger for electricity and land is pushing companies to look beyond Earth, and this is one of the first concrete hardware steps toward computing in orbit.
+
+*Source: CNBC (via The Neuron), December 1, 2026*
+
+### Topic: Geopolitics
+
+**Hormuz Standoff Raises Fresh US-Iran War Fears**
+
+- The **Strait of Hormuz**, the narrow sea route that normally carries about a fifth of the world's oil, has been largely shut since **March**, when the US and Israel launched attacks on Iran. The US now runs a **naval blockade** (warships stopping ships going to or from Iran).
+- On **December 1**, Iran's **Revolutionary Guards** (IRGC, Iran's elite military force) said they will **soon act to break the blockade**, according to Reuters.
+- The Wall Street Journal reports the IRGC may widen its targets to include **tugboats** that help ships through the strait, not just tankers and cargo vessels.
+- **Donald Trump** said the US is not seeking "an agreement" with Iran, yet AP reports he **refused** Israeli PM **Benjamin Netanyahu's** request this week for permission to strike Iran.
+- The closure has already cut global supplies of **oil, gas, fertilizer and helium**.
+
+**Why it matters:** Any clash at Hormuz could restart a wider war and push up fuel and food prices worldwide.
+
+*Source: Foreign Exchanges (citing Reuters, AP, WSJ), December 2, 2026*
+
+### Topic: Environment
+
+**COP31 Ends in Deadlock Over Fossil Fuels**
+
+- The UN climate summit **COP31** in **Antalya, Türkiye** ended on **November 22**, two days late, **without a final agreement**, making it the longest COP ever.
+- The sticking point was **fossil fuels**: a first draft called for "accelerated action to phase out fossil fuels," but that line was later deleted.
+- The **EU** and a coalition led by **France** and **Panama** (with countries from Africa, Latin America and the Pacific) rejected the weaker text, while oil producers such as **Saudi Arabia** opposed stronger wording.
+- COP decisions need **every country to agree**, so the president, **Murat Kurum**, said the decisions were "not adopted." Targets on electricity supplying over a third of world energy by **2035** fell with them.
+- The **US** sent no delegation for the second year in a row. Current national plans point to just over **2.5°C** of warming, well above the Paris goal of 1.5°C.
+
+**Why it matters:** Without a shared deal, cutting emissions now depends more on individual countries and markets than on global agreements.
+
+*Source: CBS News, November 22, 2026*
+
+### Topic: Economics
+
+**Fed Expected to Raise Rates on December 9**
+
+- The **Federal Reserve** (the US central bank) is widely expected to **raise interest rates** at its **December 9** meeting, a move markets have largely "priced in."
+- Its key rate currently sits at **3.75%-4.00%**. Investors see **one to three more hikes** in 2027 as the most likely path.
+- The reason is stubborn inflation: the **PCE price index**, the Fed's preferred measure of price rises, was up **3.8%** from a year earlier in October, nearly double the **2%** target.
+- The economy itself looks solid: **unemployment** is about **4.1%** and third-quarter growth (GDP) was estimated at **4.3%**.
+- One bright spot: **oil prices** fell from above **$100** to near **$80** a barrel in November. The next consumer price (CPI) report lands on **December 10**, the day after the Fed decides.
+
+**Why it matters:** Higher rates make borrowing for homes, cars and businesses more expensive, slowing spending to bring prices under control.
+
+*Source: Forbes, November 30, 2026*
+
+---
+
+## 2026-11-21
+
+### Topic: AI Technology
+
+**Anthropic's Record IPO Values It Near $1.5 Trillion**
+
+- **Anthropic**, the AI company behind the Claude models, made its stock market debut this week in what reports call a **record IPO** (initial public offering, its first sale of shares to the public).
+- According to **Semafor**, the IPO raised **$81.3 billion** by selling **980 million shares**, plus another **$26 billion** in private funding, for **$107.3 billion** in total.
+- The offering valued the company at roughly **$1.5 trillion** before trading began.
+- The windfall created thousands of new millionaires and several billionaires among staff and early backers.
+- Rival **OpenAI** has pushed its own listing to next year. Earlier this month Anthropic reported nearly **$17 billion** in quarterly revenue.
+
+**Why it matters:** Ordinary investors can now buy into a leading AI lab directly, and the big question shifts to whether its sales can grow fast enough to justify such a huge price tag and its heavy computing costs.
+
+*Source: The Neuron (citing Semafor), November 20, 2026*
+
+### Topic: Geopolitics
+
+**Trump, Xi and Putin Hold First Three-Way Summit**
+
+- On **November 19**, **Donald Trump**, **Xi Jinping** and **Vladimir Putin** met together for the first time, on the sidelines of the **APEC** summit in **Shenzhen, China**.
+- The talks lasted just over an hour and ended with a joint **"peace declaration."**
+- The three pledged stable energy flows and a dialogue on **reducing nuclear risks** and stopping the spread of nuclear weapons. There was no concrete arms-control deal; the last US-Russia nuclear treaty, **New START**, expired earlier this year.
+- Trump said Xi agreed the **Strait of Hormuz** must stay open and **Iran** must not get nuclear weapons. The Kremlin said **Ukraine** was not the main topic, and no progress on the war was announced.
+- The day before, Xi called China-Russia ties "firm as a mountain."
+
+**Why it matters:** The three biggest nuclear powers talking together is a symbolic first, but without firm commitments the meeting is more about tone than real change.
+
+*Source: Al Jazeera, November 19, 2026*
+
+### Topic: Environment
+
+**COP31 Draft Drops Fossil Fuel Phase-Out Language**
+
+- On **November 19**, negotiators at **COP31** in **Antalya, Türkiye** released a revised, shorter draft of the summit's main decision (the "cover decision"), cut from **144** to **80** paragraphs.
+- It removed all references to **transitioning away from fossil fuels**, the headline promise from COP28 in 2023.
+- It kept a new goal to raise **electricity's share** of global energy use to **35% by 2035** ("35 by 35"), backed by the EU but opposed by India and other developing countries.
+- A **$120 billion-a-year** adaptation finance target was replaced by a vaguer call to **triple** adaptation funding, with no dollar figure.
+- Campaign groups criticised the draft, and **Panama** threatened to block agreement. The talks were due to close on **November 20**.
+
+**Why it matters:** Whether the final deal names fossil fuels and puts a number on help for vulnerable countries shows how serious governments are about cutting emissions.
+
+**Jargon note:** *Adaptation finance* is money to help communities cope with climate impacts, such as building flood defences.
+
+*Source: Down To Earth, November 19, 2026*
+
+### Topic: Economics
+
+**Fed Minutes Signal More Interest Rate Hikes Ahead**
+
+- Minutes (official notes) from the **Federal Reserve's** October 27-28 meeting, released on **November 18**, showed **almost all** officials think further rate hikes are likely needed.
+- Rates were held at **3.75%-4.00%** in October, but two officials voted for a hike, and a couple said a bigger move could come in **December** if inflation stays high.
+- Fed Governor **Christopher Waller** went further, calling for a **0.5 percentage point** hike, worried that **3% inflation** is becoming normal.
+- The minutes also flagged rising **AI-related borrowing** as a risk to financial stability.
+- Markets reacted: the **10-year Treasury yield** closed near **5.07%**, the Dow fell **1.1%**, and gold dropped about **3%** to around **$3,727** an ounce. October retail sales grew just **0.2%**, down from 0.8% in September.
+
+**Why it matters:** Higher interest rates make mortgages, car loans and business borrowing more expensive, which can cool inflation but also slow the economy.
+
+*Source: 1Trader and investingLive, November 18, 2026*
+
+---
+
 ## 2026-11-12
 
 ### Topic: AI Technology
