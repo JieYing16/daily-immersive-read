@@ -1,6 +1,52 @@
 {
- "generated": "2026-12-03T23:13:03",
+ "generated": "2026-12-09T18:12:36",
  "days": [
+  {
+   "date": "2026-12-09",
+   "label": "Wednesday, 9 December 2026",
+   "entries": [
+    {
+     "id": "2026-12-09-ai-technology",
+     "topic": "AI Technology",
+     "title": "AI Discoveries Spark Urgent Encryption Upgrade Warning",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>The US <strong>National Security Agency (NSA)</strong> said leading AI companies disclosed \"recent discoveries\" that affect the security of some <strong>encryption</strong> (the maths that keeps bank logins, messages and payments private).</li>\n<li>Days earlier, <strong>Anthropic</strong> said unreleased <strong>Claude</strong> models found a new theoretical method for attacking maths problems that encryption relies on. It said the method cannot be used for practical attacks yet.</li>\n<li><strong>OpenAI, Anthropic and Google</strong>, joined by Amazon, Apple, Microsoft and others, backed the call to switch to <strong>post-quantum cryptography</strong> (newer encryption designed to resist both today's computers and future quantum computers).</li>\n<li>Officials stressed current encryption is <strong>not broken</strong>, but warned attackers may already be stockpiling encrypted data to unlock later. NATO chief <strong>Mark Rutte</strong> said on December 7 that AI could threaten alliance codes sooner than quantum computers.</li>\n</ul>",
+     "whyHtml": "AI is now speeding up science fast enough that security upgrades planned for 2030–2035 may need to happen within a year or two.",
+     "noteHtml": "",
+     "sourceHtml": "Source: PBS NewsHour / AP, December 3, 2026; FT via 10 Things, December 8, 2026"
+    },
+    {
+     "id": "2026-12-09-geopolitics",
+     "topic": "Geopolitics",
+     "title": "Trump Ties Ukraine Aid to Shutdown Fight",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>US government funding runs out on <strong>December 11</strong>; without a deal, a <strong>shutdown</strong> (non-essential federal work stops) begins that Saturday.</li>\n<li><strong>Democrats</strong>, who won the November midterm elections, want to use the funding bill to limit spending on the <strong>war with Iran</strong>, now over nine months old. Republicans want a bigger military budget; Trump has asked for about <strong>$1.5 trillion</strong>.</li>\n<li>On <strong>December 7</strong>, Trump posted that a shutdown would force the US to move troops out of <strong>Asia, Europe</strong> and elsewhere, and to stop foreign aid, <strong>\"including to Ukraine.\"</strong></li>\n<li>The Wall Street Journal reports Defence Secretary <strong>Pete Hegseth</strong> has prepared an unsigned order halting intelligence, logistics and weapons support for Ukraine.</li>\n</ul>",
+     "whyHtml": "A budget fight in Washington could suddenly cut Ukraine's support and shake US alliances in Europe and Asia.",
+     "noteHtml": "",
+     "sourceHtml": "Source: Euronews, December 7, 2026; WSJ/FT via 10 Things, December 8, 2026"
+    },
+    {
+     "id": "2026-12-09-environment",
+     "topic": "Environment",
+     "title": "Earth's Natural Carbon Sponges Are Weakening",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>Land and oceans usually soak up about <strong>half</strong> of the carbon dioxide (CO2) humans emit. A preliminary <strong>NASA–Caltech</strong> analysis released December 6 found they have absorbed <strong>less CO2 in recent months than in at least four decades</strong>.</li>\n<li>The estimate comes from NASA's <strong>OCO-2 satellite</strong>, which measures CO2 in the air, compared with estimates of emissions from power plants and factories.</li>\n<li>The main driver is this year's <strong>El Niño</strong> (a natural warming of the Pacific that shifts weather worldwide), the strongest on record: droughts slowed plant growth, fires burned in <strong>Indonesia</strong> and the <strong>Amazon</strong>, and heat made soil microbes release more CO2.</li>\n<li>Preliminary data also show <strong>November 2026</strong> was the first month on record more than <strong>2°C</strong> hotter than pre-industrial times.</li>\n</ul>",
+     "whyHtml": "If nature absorbs less, more of our pollution stays in the air, so warming speeds up even if emissions stay flat.",
+     "noteHtml": "",
+     "sourceHtml": "Source: The New York Times, December 6, 2026"
+    },
+    {
+     "id": "2026-12-09-economics",
+     "topic": "Economics",
+     "title": "Fed Expected to Raise Rates Again Today",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>The <strong>Federal Reserve</strong> (the US central bank) ends its last meeting of 2026 today, <strong>December 9</strong>, with a decision at 2 pm ET.</li>\n<li>Markets give about <strong>95% odds</strong> of a <strong>0.25-point hike</strong>, lifting its key interest rate range from <strong>3.75–4.00%</strong> to <strong>4.00–4.25%</strong>. It would be the second hike since September.</li>\n<li>The reason is stubborn <strong>inflation</strong> (rising prices): the Fed's preferred measure rose <strong>3.8%</strong> over the year to October, far above its <strong>2%</strong> target, with high <strong>energy prices</strong> from the Iran conflict adding pressure.</li>\n<li>Chair <strong>Kevin Warsh</strong> faces pressure from President Trump, who wants a \"GIANT\" rate cut. Several banks, including Nomura and Deutsche Bank, expect another hike in 2027.</li>\n</ul>",
+     "whyHtml": "Higher rates make mortgages, car loans and credit cards more expensive, but are meant to slow price rises.",
+     "noteHtml": "",
+     "sourceHtml": "Source: Kiplinger, December 8, 2026"
+    }
+   ]
+  },
   {
    "date": "2026-12-03",
    "label": "Thursday, 3 December 2026",

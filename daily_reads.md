@@ -1,5 +1,61 @@
 # Daily Immersive Read Log
 
+## 2026-12-09
+
+### Topic: AI Technology
+
+**AI Discoveries Spark Urgent Encryption Upgrade Warning**
+
+- The US **National Security Agency (NSA)** said leading AI companies disclosed "recent discoveries" that affect the security of some **encryption** (the maths that keeps bank logins, messages and payments private).
+- Days earlier, **Anthropic** said unreleased **Claude** models found a new theoretical method for attacking maths problems that encryption relies on. It said the method cannot be used for practical attacks yet.
+- **OpenAI, Anthropic and Google**, joined by Amazon, Apple, Microsoft and others, backed the call to switch to **post-quantum cryptography** (newer encryption designed to resist both today's computers and future quantum computers).
+- Officials stressed current encryption is **not broken**, but warned attackers may already be stockpiling encrypted data to unlock later. NATO chief **Mark Rutte** said on December 7 that AI could threaten alliance codes sooner than quantum computers.
+
+**Why it matters:** AI is now speeding up science fast enough that security upgrades planned for 2030–2035 may need to happen within a year or two.
+
+*Source: PBS NewsHour / AP, December 3, 2026; FT via 10 Things, December 8, 2026*
+
+### Topic: Geopolitics
+
+**Trump Ties Ukraine Aid to Shutdown Fight**
+
+- US government funding runs out on **December 11**; without a deal, a **shutdown** (non-essential federal work stops) begins that Saturday.
+- **Democrats**, who won the November midterm elections, want to use the funding bill to limit spending on the **war with Iran**, now over nine months old. Republicans want a bigger military budget; Trump has asked for about **$1.5 trillion**.
+- On **December 7**, Trump posted that a shutdown would force the US to move troops out of **Asia, Europe** and elsewhere, and to stop foreign aid, **"including to Ukraine."**
+- The Wall Street Journal reports Defence Secretary **Pete Hegseth** has prepared an unsigned order halting intelligence, logistics and weapons support for Ukraine.
+
+**Why it matters:** A budget fight in Washington could suddenly cut Ukraine's support and shake US alliances in Europe and Asia.
+
+*Source: Euronews, December 7, 2026; WSJ/FT via 10 Things, December 8, 2026*
+
+### Topic: Environment
+
+**Earth's Natural Carbon Sponges Are Weakening**
+
+- Land and oceans usually soak up about **half** of the carbon dioxide (CO2) humans emit. A preliminary **NASA–Caltech** analysis released December 6 found they have absorbed **less CO2 in recent months than in at least four decades**.
+- The estimate comes from NASA's **OCO-2 satellite**, which measures CO2 in the air, compared with estimates of emissions from power plants and factories.
+- The main driver is this year's **El Niño** (a natural warming of the Pacific that shifts weather worldwide), the strongest on record: droughts slowed plant growth, fires burned in **Indonesia** and the **Amazon**, and heat made soil microbes release more CO2.
+- Preliminary data also show **November 2026** was the first month on record more than **2°C** hotter than pre-industrial times.
+
+**Why it matters:** If nature absorbs less, more of our pollution stays in the air, so warming speeds up even if emissions stay flat.
+
+*Source: The New York Times, December 6, 2026*
+
+### Topic: Economics
+
+**Fed Expected to Raise Rates Again Today**
+
+- The **Federal Reserve** (the US central bank) ends its last meeting of 2026 today, **December 9**, with a decision at 2 pm ET.
+- Markets give about **95% odds** of a **0.25-point hike**, lifting its key interest rate range from **3.75–4.00%** to **4.00–4.25%**. It would be the second hike since September.
+- The reason is stubborn **inflation** (rising prices): the Fed's preferred measure rose **3.8%** over the year to October, far above its **2%** target, with high **energy prices** from the Iran conflict adding pressure.
+- Chair **Kevin Warsh** faces pressure from President Trump, who wants a "GIANT" rate cut. Several banks, including Nomura and Deutsche Bank, expect another hike in 2027.
+
+**Why it matters:** Higher rates make mortgages, car loans and credit cards more expensive, but are meant to slow price rises.
+
+*Source: Kiplinger, December 8, 2026*
+
+---
+
 ## 2026-12-03
 
 ### Topic: AI Technology
