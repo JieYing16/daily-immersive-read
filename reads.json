@@ -1,6 +1,98 @@
 {
- "generated": "2026-12-09T23:12:35",
+ "generated": "2026-12-14T05:00:12",
  "days": [
+  {
+   "date": "2026-12-14",
+   "label": "Monday, 14 December 2026",
+   "entries": [
+    {
+     "id": "2026-12-14-ai-technology",
+     "topic": "AI Technology",
+     "title": "TIME Names Anthropic's Dario Amodei Person of the Year",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>On <strong>December 10</strong>, TIME magazine named <strong>Dario Amodei</strong>, the 43-year-old co-founder and CEO of <strong>Anthropic</strong> (the company behind the <strong>Claude</strong> AI models), its <strong>2026 Person of the Year</strong>.</li>\n<li>Last year he shared the cover with seven other tech leaders as the \"<strong>Architects of AI</strong>.\" This year he is the sole pick, only the eighth solo business leader to get the title.</li>\n<li>TIME's editor called him a man pushing ahead with a technology he openly fears: by his own account, AI could help <strong>cure cancer</strong> but could also pose <strong>catastrophic risks</strong>.</li>\n<li>The same week, Anthropic raised its own estimate of the risk of AI \"<strong>misalignment</strong>\" (an AI pursuing goals its makers didn't intend) from \"very low\" to \"low.\"</li>\n<li>TIME stresses the title is <strong>not an award</strong>; it marks whoever most shaped the year's news, for better or worse.</li>\n</ul>",
+     "whyHtml": "For the second year running, AI is TIME's defining story, showing how central the technology and its risks have become.",
+     "noteHtml": "",
+     "sourceHtml": "Source: TIME via ABC News, December 10, 2026; AI Weekly, December 11, 2026"
+    },
+    {
+     "id": "2026-12-14-geopolitics",
+     "topic": "Geopolitics",
+     "title": "Mercosur Summit Exposes Brazil–Argentina Split",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li><strong>Mercosur</strong> is a South American trade bloc (Brazil, Argentina, Uruguay, Paraguay and Bolivia) whose members usually <strong>negotiate trade deals together</strong> and share common import taxes, called <strong>tariffs</strong>.</li>\n<li>At the bloc's <strong>69th summit</strong> in Montevideo on <strong>December 4</strong>, Brazil's President <strong>Lula</strong> said a \"<strong>red line</strong>\" had been crossed after Argentina and Uruguay pursued their own deals, such as Argentina's 2026 agreement with the <strong>US</strong>.</li>\n<li>Lula said Brazil will now <strong>negotiate trade deals on its own</strong>, starting with <strong>Canada</strong>, which wants to reduce its reliance on the US market.</li>\n<li>Argentina's President <strong>Javier Milei</strong>, who took over the bloc's rotating presidency, called its rules outdated and asked for more freedom. The two leaders did not even greet each other, and the summit ended <strong>without agreement</strong>.</li>\n</ul>",
+     "whyHtml": "If South America's largest trade bloc splinters, global trade deals, from Canada to the EU, could be renegotiated country by country.",
+     "noteHtml": "",
+     "sourceHtml": "Source: Latin Times / Reuters, December 4, 2026; MercoPress, December 3–4, 2026"
+    },
+    {
+     "id": "2026-12-14-environment",
+     "topic": "Environment",
+     "title": "Court Rules New Zealand's Climate Plan Unlawful",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>On <strong>December 9</strong>, New Zealand's <strong>High Court</strong> ruled that the government's second <strong>emissions reduction plan</strong> (its roadmap for cutting greenhouse gases in 2026–2030) is <strong>unlawful</strong>.</li>\n<li>By law, New Zealand must keep emissions under a five-year \"<strong>budget</strong>\" of <strong>305 million tonnes</strong> of carbon dioxide-equivalent. The judge found the plan's policies did not give enough confidence the country would stay within it, criticizing \"<strong>vague promises</strong>.\"</li>\n<li>Two climate groups brought the case, arguing the plan relied too much on <strong>planting trees</strong> to absorb carbon instead of cutting pollution directly.</li>\n<li>The judge did <strong>not cancel</strong> the plan, since the country needs one in place; instead the government must <strong>reconsider</strong> it.</li>\n</ul>",
+     "whyHtml": "Courts increasingly hold governments to their own climate laws, turning targets into legal duties rather than just promises.",
+     "noteHtml": "",
+     "sourceHtml": "Source: Reuters via TimesLive, December 9, 2026; AFP via BSS News, December 9, 2026"
+    },
+    {
+     "id": "2026-12-14-economics",
+     "topic": "Economics",
+     "title": "Cheaper Gas Pulls US Prices Down",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>The <strong>Consumer Price Index</strong> (CPI, a measure of what everyday goods and services cost) <strong>fell 0.1%</strong> in <strong>November</strong> compared with October, the government reported on <strong>December 10</strong>.</li>\n<li>It was the <strong>first monthly drop since June</strong>, driven mainly by <strong>gasoline</strong>, which fell <strong>8.6%</strong> in the month.</li>\n<li>But prices are still <strong>3.7% higher</strong> than a year ago. <strong>Food</strong> kept rising (up <strong>0.5%</strong>), and <strong>shelter</strong> (rent and housing) rose <strong>0.4%</strong>.</li>\n<li>\"<strong>Core</strong>\" prices, which leave out volatile food and energy, rose <strong>0.2%</strong>, a slower pace than the previous three months.</li>\n<li>The report came a day after the <strong>Federal Reserve</strong> raised interest rates, and economists say it is not enough to stop more hikes in early <strong>2027</strong>.</li>\n</ul>",
+     "whyHtml": "Relief at the pump is welcome, but groceries and rent keep squeezing budgets, so borrowing costs are likely to stay high.",
+     "noteHtml": "",
+     "sourceHtml": "Source: CBS News / Reuters, December 10, 2026; U.S. Bureau of Labor Statistics, December 10, 2026"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "label": "Sunday, 13 December 2026",
+   "entries": [
+    {
+     "id": "2026-12-13-ai-technology",
+     "topic": "AI Technology",
+     "title": "OpenAI Reveals How Much Power ChatGPT Uses",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>On <strong>December 9</strong>, OpenAI published its first detailed report on the <strong>electricity and water</strong> used to answer ChatGPT and Codex requests, based on a sample of real queries from <strong>July 2026</strong>.</li>\n<li>A <strong>median</strong> (typical, middle-of-the-pack) query used <strong>0.33 watt-hours</strong> of electricity, about the same as running a TV for 15 seconds, and only <strong>0.002 millilitres</strong> of water at the data center (a tiny drop).</li>\n<li>But the <strong>average</strong> is much higher, <strong>2.9 watt-hours</strong>, because heavy tasks like long coding jobs or images pull the number up. Counting water used by the <strong>power plants</strong> that supply the electricity, an average US query uses about <strong>11 millilitres</strong>.</li>\n<li>OpenAI says electricity per query fell <strong>27%</strong> and on-site water fell <strong>49%</strong> from March to July, mostly thanks to software improvements. It did <strong>not</strong> share its total energy use, which keeps rising as more people use AI.</li>\n</ul>",
+     "whyHtml": "One question costs very little, but billions of them add up, so honest numbers are key to judging AI's real environmental footprint.",
+     "noteHtml": "",
+     "sourceHtml": "Source: OpenAI, December 9, 2026; AFP via BSS News, December 10, 2026"
+    },
+    {
+     "id": "2026-12-13-geopolitics",
+     "topic": "Geopolitics",
+     "title": "Shutdown Averted, Ukraine Aid Threat Lifted",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>The US Senate passed a short-term funding bill <strong>82–14</strong> on <strong>December 11</strong>, hours before the deadline. President <strong>Trump</strong> signed it on <strong>December 12</strong>, so the government stays open until <strong>March 19</strong>.</li>\n<li>The bill is a \"<strong>stopgap</strong>\" (a temporary extension at current spending levels). The House had already passed it <strong>344–74</strong>.</li>\n<li>It does <strong>not</strong> include the limits on the <strong>Iran war</strong> that many Democrats wanted, and it leaves out a bigger Senate package with extra military money.</li>\n<li>Avoiding a shutdown also removes, for now, Trump's threat to <strong>pull troops</strong> from Europe and Asia and halt foreign aid, <strong>including to Ukraine</strong>.</li>\n<li>Democrats take control of both chambers of Congress on <strong>January 3</strong>, so the next funding fight, in March, will be on their terms.</li>\n</ul>",
+     "whyHtml": "Ukraine's support and US troop commitments abroad were briefly tied to a budget deadline; that risk is paused, not gone.",
+     "noteHtml": "",
+     "sourceHtml": "Source: Al Jazeera, December 12, 2026; Federal News Network, December 11, 2026"
+    },
+    {
+     "id": "2026-12-13-environment",
+     "topic": "Environment",
+     "title": "Global Shipping Carbon Deal Sinks Again",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>Talks at the <strong>International Maritime Organization</strong> (IMO, the UN agency that sets rules for ships) ended in London on <strong>December 4</strong> with <strong>no deal</strong> on a global carbon price for shipping.</li>\n<li>The plan, called the <strong>\"net-zero framework,\"</strong> would make shipowners pay for their greenhouse gas pollution, pushing them toward cleaner fuels. Its adoption had already been delayed last year under pressure from the <strong>United States</strong>.</li>\n<li><strong>Saudi Arabia</strong> proposed letting shipowners invest in emissions-cutting projects instead of paying a mandatory charge; several <strong>European and Pacific island</strong> nations want to keep the charge.</li>\n<li>A compromise text approved at the end of the talks <strong>weakens</strong> some earlier measures, according to Carbon Brief, and Reuters says any carbon price is now unlikely before <strong>2029</strong>.</li>\n</ul>",
+     "whyHtml": "Ships carry most of the world's goods, and without one global rule, the industry faces a patchwork of regional rules and slower climate progress.",
+     "noteHtml": "",
+     "sourceHtml": "Source: Carbon Brief Daily Briefing (citing Reuters and Bloomberg), December 7, 2026"
+    },
+    {
+     "id": "2026-12-13-economics",
+     "topic": "Economics",
+     "title": "Fed Raises Rates, Signals More Hikes Ahead",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>The <strong>Federal Reserve</strong> (the US central bank) raised its key interest rate by <strong>0.25 points</strong> on <strong>December 9</strong>, to a range of <strong>4.00–4.25%</strong>. The vote was unanimous, <strong>12–0</strong>.</li>\n<li>It is the <strong>second hike</strong> of 2026, after one in September and a pause in October, and it came a day after President Trump demanded a \"giant\" rate <strong>cut</strong>.</li>\n<li>Fed officials now expect the rate to reach about <strong>4.6%</strong> by the end of <strong>2027</strong>, which implies roughly <strong>two more hikes</strong> next year.</li>\n<li>The goal is to cool stubborn <strong>inflation</strong> (rising prices), which is well above the Fed's <strong>2%</strong> target, partly due to high energy costs from the Iran war.</li>\n<li>The hike does not change existing <strong>fixed-rate mortgages</strong>, but new loans and credit card rates will likely get more expensive.</li>\n</ul>",
+     "whyHtml": "Borrowing is getting pricier into 2027, which can slow spending and hiring while the Fed fights inflation.",
+     "noteHtml": "",
+     "sourceHtml": "Source: Federal Reserve press release, December 9, 2026; Stock Analysis, December 2026"
+    }
+   ]
+  },
   {
    "date": "2026-12-09",
    "label": "Wednesday, 9 December 2026",

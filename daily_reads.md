@@ -1,5 +1,121 @@
 # Daily Immersive Read Log
 
+## 2026-12-14
+
+### Topic: AI Technology
+
+**TIME Names Anthropic's Dario Amodei Person of the Year**
+
+- On **December 10**, TIME magazine named **Dario Amodei**, the 43-year-old co-founder and CEO of **Anthropic** (the company behind the **Claude** AI models), its **2026 Person of the Year**.
+- Last year he shared the cover with seven other tech leaders as the "**Architects of AI**." This year he is the sole pick, only the eighth solo business leader to get the title.
+- TIME's editor called him a man pushing ahead with a technology he openly fears: by his own account, AI could help **cure cancer** but could also pose **catastrophic risks**.
+- The same week, Anthropic raised its own estimate of the risk of AI "**misalignment**" (an AI pursuing goals its makers didn't intend) from "very low" to "low."
+- TIME stresses the title is **not an award**; it marks whoever most shaped the year's news, for better or worse.
+
+**Why it matters:** For the second year running, AI is TIME's defining story, showing how central the technology and its risks have become.
+
+*Source: TIME via ABC News, December 10, 2026; AI Weekly, December 11, 2026*
+
+### Topic: Geopolitics
+
+**Mercosur Summit Exposes Brazil–Argentina Split**
+
+- **Mercosur** is a South American trade bloc (Brazil, Argentina, Uruguay, Paraguay and Bolivia) whose members usually **negotiate trade deals together** and share common import taxes, called **tariffs**.
+- At the bloc's **69th summit** in Montevideo on **December 4**, Brazil's President **Lula** said a "**red line**" had been crossed after Argentina and Uruguay pursued their own deals, such as Argentina's 2026 agreement with the **US**.
+- Lula said Brazil will now **negotiate trade deals on its own**, starting with **Canada**, which wants to reduce its reliance on the US market.
+- Argentina's President **Javier Milei**, who took over the bloc's rotating presidency, called its rules outdated and asked for more freedom. The two leaders did not even greet each other, and the summit ended **without agreement**.
+
+**Why it matters:** If South America's largest trade bloc splinters, global trade deals, from Canada to the EU, could be renegotiated country by country.
+
+*Source: Latin Times / Reuters, December 4, 2026; MercoPress, December 3–4, 2026*
+
+### Topic: Environment
+
+**Court Rules New Zealand's Climate Plan Unlawful**
+
+- On **December 9**, New Zealand's **High Court** ruled that the government's second **emissions reduction plan** (its roadmap for cutting greenhouse gases in 2026–2030) is **unlawful**.
+- By law, New Zealand must keep emissions under a five-year "**budget**" of **305 million tonnes** of carbon dioxide-equivalent. The judge found the plan's policies did not give enough confidence the country would stay within it, criticizing "**vague promises**."
+- Two climate groups brought the case, arguing the plan relied too much on **planting trees** to absorb carbon instead of cutting pollution directly.
+- The judge did **not cancel** the plan, since the country needs one in place; instead the government must **reconsider** it.
+
+**Why it matters:** Courts increasingly hold governments to their own climate laws, turning targets into legal duties rather than just promises.
+
+*Source: Reuters via TimesLive, December 9, 2026; AFP via BSS News, December 9, 2026*
+
+### Topic: Economics
+
+**Cheaper Gas Pulls US Prices Down**
+
+- The **Consumer Price Index** (CPI, a measure of what everyday goods and services cost) **fell 0.1%** in **November** compared with October, the government reported on **December 10**.
+- It was the **first monthly drop since June**, driven mainly by **gasoline**, which fell **8.6%** in the month.
+- But prices are still **3.7% higher** than a year ago. **Food** kept rising (up **0.5%**), and **shelter** (rent and housing) rose **0.4%**.
+- "**Core**" prices, which leave out volatile food and energy, rose **0.2%**, a slower pace than the previous three months.
+- The report came a day after the **Federal Reserve** raised interest rates, and economists say it is not enough to stop more hikes in early **2027**.
+
+**Why it matters:** Relief at the pump is welcome, but groceries and rent keep squeezing budgets, so borrowing costs are likely to stay high.
+
+*Source: CBS News / Reuters, December 10, 2026; U.S. Bureau of Labor Statistics, December 10, 2026*
+
+---
+
+## 2026-12-13
+
+### Topic: AI Technology
+
+**OpenAI Reveals How Much Power ChatGPT Uses**
+
+- On **December 9**, OpenAI published its first detailed report on the **electricity and water** used to answer ChatGPT and Codex requests, based on a sample of real queries from **July 2026**.
+- A **median** (typical, middle-of-the-pack) query used **0.33 watt-hours** of electricity, about the same as running a TV for 15 seconds, and only **0.002 millilitres** of water at the data center (a tiny drop).
+- But the **average** is much higher, **2.9 watt-hours**, because heavy tasks like long coding jobs or images pull the number up. Counting water used by the **power plants** that supply the electricity, an average US query uses about **11 millilitres**.
+- OpenAI says electricity per query fell **27%** and on-site water fell **49%** from March to July, mostly thanks to software improvements. It did **not** share its total energy use, which keeps rising as more people use AI.
+
+**Why it matters:** One question costs very little, but billions of them add up, so honest numbers are key to judging AI's real environmental footprint.
+
+*Source: OpenAI, December 9, 2026; AFP via BSS News, December 10, 2026*
+
+### Topic: Geopolitics
+
+**Shutdown Averted, Ukraine Aid Threat Lifted**
+
+- The US Senate passed a short-term funding bill **82–14** on **December 11**, hours before the deadline. President **Trump** signed it on **December 12**, so the government stays open until **March 19**.
+- The bill is a "**stopgap**" (a temporary extension at current spending levels). The House had already passed it **344–74**.
+- It does **not** include the limits on the **Iran war** that many Democrats wanted, and it leaves out a bigger Senate package with extra military money.
+- Avoiding a shutdown also removes, for now, Trump's threat to **pull troops** from Europe and Asia and halt foreign aid, **including to Ukraine**.
+- Democrats take control of both chambers of Congress on **January 3**, so the next funding fight, in March, will be on their terms.
+
+**Why it matters:** Ukraine's support and US troop commitments abroad were briefly tied to a budget deadline; that risk is paused, not gone.
+
+*Source: Al Jazeera, December 12, 2026; Federal News Network, December 11, 2026*
+
+### Topic: Environment
+
+**Global Shipping Carbon Deal Sinks Again**
+
+- Talks at the **International Maritime Organization** (IMO, the UN agency that sets rules for ships) ended in London on **December 4** with **no deal** on a global carbon price for shipping.
+- The plan, called the **"net-zero framework,"** would make shipowners pay for their greenhouse gas pollution, pushing them toward cleaner fuels. Its adoption had already been delayed last year under pressure from the **United States**.
+- **Saudi Arabia** proposed letting shipowners invest in emissions-cutting projects instead of paying a mandatory charge; several **European and Pacific island** nations want to keep the charge.
+- A compromise text approved at the end of the talks **weakens** some earlier measures, according to Carbon Brief, and Reuters says any carbon price is now unlikely before **2029**.
+
+**Why it matters:** Ships carry most of the world's goods, and without one global rule, the industry faces a patchwork of regional rules and slower climate progress.
+
+*Source: Carbon Brief Daily Briefing (citing Reuters and Bloomberg), December 7, 2026*
+
+### Topic: Economics
+
+**Fed Raises Rates, Signals More Hikes Ahead**
+
+- The **Federal Reserve** (the US central bank) raised its key interest rate by **0.25 points** on **December 9**, to a range of **4.00–4.25%**. The vote was unanimous, **12–0**.
+- It is the **second hike** of 2026, after one in September and a pause in October, and it came a day after President Trump demanded a "giant" rate **cut**.
+- Fed officials now expect the rate to reach about **4.6%** by the end of **2027**, which implies roughly **two more hikes** next year.
+- The goal is to cool stubborn **inflation** (rising prices), which is well above the Fed's **2%** target, partly due to high energy costs from the Iran war.
+- The hike does not change existing **fixed-rate mortgages**, but new loans and credit card rates will likely get more expensive.
+
+**Why it matters:** Borrowing is getting pricier into 2027, which can slow spending and hiring while the Fed fights inflation.
+
+*Source: Federal Reserve press release, December 9, 2026; Stock Analysis, December 2026*
+
+---
+
 ## 2026-12-09
 
 ### Topic: AI Technology
