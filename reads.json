@@ -1,6 +1,52 @@
 {
- "generated": "2026-12-14T09:05:07",
+ "generated": "2026-12-15T19:05:44",
  "days": [
+  {
+   "date": "2026-12-15",
+   "label": "Tuesday, 15 December 2026",
+   "entries": [
+    {
+     "id": "2026-12-15-ai-technology",
+     "topic": "AI Technology",
+     "title": "South Korea Gives Everyone Free AI Assistants",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>On <strong>December 14</strong>, South Korea's science ministry launched \"<strong>AI for All</strong>,\" a government-backed program offering <strong>free AI assistants</strong> to its roughly <strong>52 million</strong> citizens, starting <strong>December 15</strong>.</li>\n<li>Three local companies built the services, all running on <strong>Korean-made AI models</strong>: <strong>SK Telecom's A.ll</strong>, <strong>Kakao's Dr. TalkTalk</strong> and <strong>KT's eeumcube</strong>.</li>\n<li>Instead of requiring a new app, people can reach them through <strong>phone calls, text messages, the KakaoTalk messenger and even TV</strong>, so older or less tech-savvy people can join in. SK Telecom's version can, for example, place calls and make reservations for you.</li>\n<li>Basic chatbot and public-service features are free with <strong>no usage limit</strong>. It is pitched as a homegrown alternative to foreign tools like <strong>ChatGPT</strong>.</li>\n<li>Launch day was bumpy: heavy traffic caused <strong>errors and outages</strong> on all three services in the first hours.</li>\n</ul>",
+     "whyHtml": "Countries increasingly want their own \"sovereign\" AI rather than relying on US companies, and Korea is testing whether a government can put AI in every citizen's hands.",
+     "noteHtml": "",
+     "sourceHtml": "Source: Bloomberg / Taipei Times, December 14–15, 2026; Korea JoongAng Daily, December 15, 2026"
+    },
+    {
+     "id": "2026-12-15-geopolitics",
+     "topic": "Geopolitics",
+     "title": "Ukraine War Splits Leaders at Miami G20",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>The <strong>G20</strong>, a yearly summit of the world's <strong>20 largest economies</strong>, opened on <strong>December 14</strong> at President <strong>Trump's Doral golf resort</strong> near Miami.</li>\n<li>Russian President <strong>Vladimir Putin</strong> joined by <strong>video call</strong>, a rare appearance. He denied that the nearly five-year war was a Russian \"<strong>invasion</strong>\" and argued Western <strong>sanctions</strong> (economic penalties) are hurting Europe.</li>\n<li><strong>European leaders</strong>, including France's <strong>Macron</strong> and Germany's <strong>Merz</strong>, pushed back hard, saying Putin alone is responsible for ending the war. Trump, by contrast, has tended to <strong>blame both sides</strong> and played down the criticism as \"different views.\"</li>\n<li>Ukraine's President <strong>Zelensky</strong> was <strong>not invited</strong>; Trump said Ukraine is not a G20 member.</li>\n<li>Leaders also discussed the <strong>conflict with Iran</strong>, <strong>tariffs</strong> (import taxes) and <strong>artificial intelligence</strong>.</li>\n</ul>",
+     "whyHtml": "The open split between the US and Europe over who is to blame shapes any future peace deal and the West's unity against Russia.",
+     "noteHtml": "",
+     "sourceHtml": "Source: Washington Post, December 14, 2026; France 24 / AFP, December 15, 2026"
+    },
+    {
+     "id": "2026-12-15-environment",
+     "topic": "Environment",
+     "title": "EU Delays Carbon Price on Long Flights",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>The EU's <strong>Emissions Trading System</strong> (ETS) makes polluters, including airlines, <strong>pay for each tonne of carbon dioxide</strong> they emit. Today it mostly covers flights <strong>inside Europe</strong>.</li>\n<li>In July, the European Commission proposed extending it from <strong>2029</strong> to flights leaving Europe for destinations within <strong>5,000 km</strong> of Frankfurt, such as <strong>Paris to Dubai</strong>.</li>\n<li>In mid-December, EU governments voted to <strong>push that start date back to 2032</strong>, after lobbying by airlines and plane-maker <strong>Airbus</strong>.</li>\n<li>Green group <strong>Transport &amp; Environment</strong> said the delay lets <strong>millions of tonnes of CO2</strong> escape carbon pricing and leaves European airlines at a disadvantage against Gulf and Turkish rivals that fly through their own hubs.</li>\n<li>The <strong>European Parliament</strong> still gets a say; it postponed its vote to <strong>early 2027</strong>.</li>\n</ul>",
+     "whyHtml": "Flying is one of the hardest sources of emissions to cut, and every delay in pricing it means more pollution goes uncharged.",
+     "noteHtml": "",
+     "sourceHtml": "Source: Transport & Environment, December 2026; SustainabilityOnline, December 14, 2026"
+    },
+    {
+     "id": "2026-12-15-economics",
+     "topic": "Economics",
+     "title": "Europe's Russian Gas Ban Arrives Amid Price Spike",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>On <strong>January 1, 2027</strong>, the EU's ban on imports of Russian <strong>liquefied natural gas</strong> (LNG, gas cooled into liquid so it can travel by ship) takes effect, under a law agreed in <strong>December 2025</strong>. Pipeline gas follows later in 2027.</li>\n<li>The timing is tough: European gas prices have <strong>jumped more than 150%</strong> this year, largely because of shipping disruptions in the <strong>Strait of Hormuz</strong> linked to the conflict with Iran.</li>\n<li>Russia is Europe's <strong>second-largest LNG supplier</strong>. Italy's energy giant <strong>Eni</strong> warned the loss of about <strong>20 billion cubic metres</strong> a year could strain supplies if winter is cold and storage runs low.</li>\n<li>With little wind, <strong>Germany</strong> has been burning more <strong>coal and fuel oil</strong> to keep the lights on. EU Energy Commissioner <strong>Dan Jørgensen</strong> says the ban will stay anyway.</li>\n</ul>",
+     "whyHtml": "Higher energy bills ripple into the cost of food, factories and heating, testing how much Europe will pay to cut Russia off.",
+     "noteHtml": "",
+     "sourceHtml": "Source: Forbes, December 6, 2026; Reuters via Wisevoter, December 6, 2026; Climate and Economy, December 14, 2026"
+    }
+   ]
+  },
   {
    "date": "2026-12-14",
    "label": "Monday, 14 December 2026",

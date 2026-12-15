@@ -1,5 +1,64 @@
 # Daily Immersive Read Log
 
+## 2026-12-15
+
+### Topic: AI Technology
+
+**South Korea Gives Everyone Free AI Assistants**
+
+- On **December 14**, South Korea's science ministry launched "**AI for All**," a government-backed program offering **free AI assistants** to its roughly **52 million** citizens, starting **December 15**.
+- Three local companies built the services, all running on **Korean-made AI models**: **SK Telecom's A.ll**, **Kakao's Dr. TalkTalk** and **KT's eeumcube**.
+- Instead of requiring a new app, people can reach them through **phone calls, text messages, the KakaoTalk messenger and even TV**, so older or less tech-savvy people can join in. SK Telecom's version can, for example, place calls and make reservations for you.
+- Basic chatbot and public-service features are free with **no usage limit**. It is pitched as a homegrown alternative to foreign tools like **ChatGPT**.
+- Launch day was bumpy: heavy traffic caused **errors and outages** on all three services in the first hours.
+
+**Why it matters:** Countries increasingly want their own "sovereign" AI rather than relying on US companies, and Korea is testing whether a government can put AI in every citizen's hands.
+
+*Source: Bloomberg / Taipei Times, December 14–15, 2026; Korea JoongAng Daily, December 15, 2026*
+
+### Topic: Geopolitics
+
+**Ukraine War Splits Leaders at Miami G20**
+
+- The **G20**, a yearly summit of the world's **20 largest economies**, opened on **December 14** at President **Trump's Doral golf resort** near Miami.
+- Russian President **Vladimir Putin** joined by **video call**, a rare appearance. He denied that the nearly five-year war was a Russian "**invasion**" and argued Western **sanctions** (economic penalties) are hurting Europe.
+- **European leaders**, including France's **Macron** and Germany's **Merz**, pushed back hard, saying Putin alone is responsible for ending the war. Trump, by contrast, has tended to **blame both sides** and played down the criticism as "different views."
+- Ukraine's President **Zelensky** was **not invited**; Trump said Ukraine is not a G20 member.
+- Leaders also discussed the **conflict with Iran**, **tariffs** (import taxes) and **artificial intelligence**.
+
+**Why it matters:** The open split between the US and Europe over who is to blame shapes any future peace deal and the West's unity against Russia.
+
+*Source: Washington Post, December 14, 2026; France 24 / AFP, December 15, 2026*
+
+### Topic: Environment
+
+**EU Delays Carbon Price on Long Flights**
+
+- The EU's **Emissions Trading System** (ETS) makes polluters, including airlines, **pay for each tonne of carbon dioxide** they emit. Today it mostly covers flights **inside Europe**.
+- In July, the European Commission proposed extending it from **2029** to flights leaving Europe for destinations within **5,000 km** of Frankfurt, such as **Paris to Dubai**.
+- In mid-December, EU governments voted to **push that start date back to 2032**, after lobbying by airlines and plane-maker **Airbus**.
+- Green group **Transport & Environment** said the delay lets **millions of tonnes of CO2** escape carbon pricing and leaves European airlines at a disadvantage against Gulf and Turkish rivals that fly through their own hubs.
+- The **European Parliament** still gets a say; it postponed its vote to **early 2027**.
+
+**Why it matters:** Flying is one of the hardest sources of emissions to cut, and every delay in pricing it means more pollution goes uncharged.
+
+*Source: Transport & Environment, December 2026; SustainabilityOnline, December 14, 2026*
+
+### Topic: Economics
+
+**Europe's Russian Gas Ban Arrives Amid Price Spike**
+
+- On **January 1, 2027**, the EU's ban on imports of Russian **liquefied natural gas** (LNG, gas cooled into liquid so it can travel by ship) takes effect, under a law agreed in **December 2025**. Pipeline gas follows later in 2027.
+- The timing is tough: European gas prices have **jumped more than 150%** this year, largely because of shipping disruptions in the **Strait of Hormuz** linked to the conflict with Iran.
+- Russia is Europe's **second-largest LNG supplier**. Italy's energy giant **Eni** warned the loss of about **20 billion cubic metres** a year could strain supplies if winter is cold and storage runs low.
+- With little wind, **Germany** has been burning more **coal and fuel oil** to keep the lights on. EU Energy Commissioner **Dan Jørgensen** says the ban will stay anyway.
+
+**Why it matters:** Higher energy bills ripple into the cost of food, factories and heating, testing how much Europe will pay to cut Russia off.
+
+*Source: Forbes, December 6, 2026; Reuters via Wisevoter, December 6, 2026; Climate and Economy, December 14, 2026*
+
+---
+
 ## 2026-12-14
 
 ### Topic: AI Technology
