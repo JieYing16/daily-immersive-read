@@ -1,6 +1,52 @@
 {
- "generated": "2026-12-15T19:05:44",
+ "generated": "2026-12-16T18:05:05",
  "days": [
+  {
+   "date": "2026-12-16",
+   "label": "Wednesday, 16 December 2026",
+   "entries": [
+    {
+     "id": "2026-12-16-ai-technology",
+     "topic": "AI Technology",
+     "title": "WhatsApp Shuts Out Rival AI Assistants",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>From <strong>December 14</strong>, Meta began blocking <strong>general-purpose AI assistants</strong> made by other companies from WhatsApp's <strong>Business API</strong> (the tool companies use to run chatbots inside the app) in the <strong>US, India</strong> and most other countries.</li>\n<li>The first well-known casualty is <strong>Instinct</strong>, a personal AI agent you text like a contact. It has launched its <strong>own app</strong> and is moving to <strong>Signal, Telegram and RCS</strong> text messaging.</li>\n<li>Meta's own assistants, <strong>Meta AI</strong> and the agent <strong>Muse</strong>, stay inside WhatsApp. Ordinary business chatbots, like a shop answering customer questions, are not affected.</li>\n<li>Rivals still work in <strong>Europe, Brazil and Turkey</strong>, where competition regulators ordered Meta to keep the door open. On <strong>December 9</strong>, the UK's <strong>Competition and Markets Authority</strong> opened its own investigation and may force access there too.</li>\n</ul>",
+     "whyHtml": "Whoever controls the apps billions of people already use can decide which AI assistants they meet, so regulators are treating access as a fair-competition issue.",
+     "noteHtml": "",
+     "sourceHtml": "Source: TechCrunch, December 10, 2026; Notebookcheck / 24/7 Wall St., December 11, 2026"
+    },
+    {
+     "id": "2026-12-16-geopolitics",
+     "topic": "Geopolitics",
+     "title": "Europe's Missile Shield Coalition Meets in Paris",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>On <strong>December 16</strong>, France's President <strong>Macron</strong> hosts the <strong>Anti-Ballistic Missile Coalition</strong> in Paris, with Ukraine's President <strong>Zelensky</strong> expected to attend.</li>\n<li>The coalition was founded on <strong>July 13, 2026</strong> by <strong>Ukraine and nine European countries</strong>: Denmark, France, Germany, Italy, the Netherlands, Norway, Spain, Sweden and the UK. Its aim is a shared European defence against <strong>ballistic missiles</strong>, which fly very high and fast and are much harder to stop than drones.</li>\n<li>A key project is <strong>Freyja</strong>, a Ukrainian-led interceptor system that Kyiv hopes can one day rival the American-made <strong>Patriot</strong>.</li>\n<li>The meeting follows weeks of heavier <strong>Russian missile strikes</strong> on Ukrainian cities and power plants, which have strained Ukraine's supply of interceptors.</li>\n<li>Russia has dismissed the group as a \"coalition of warmongers.\"</li>\n</ul>",
+     "whyHtml": "Europe is trying to build its own missile defence rather than depend on scarce US systems, a test of how far it can protect itself.",
+     "noteHtml": "",
+     "sourceHtml": "Source: Reuters via The Star, December 10–11, 2026; Kyiv Independent, December 10, 2026; Al Jazeera, July 14, 2026"
+    },
+    {
+     "id": "2026-12-16-environment",
+     "topic": "Environment",
+     "title": "2027 Forecast to Be Hottest Year Yet",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>On <strong>December 10</strong>, the UK's weather service, the <strong>Met Office</strong>, said 2027 is \"<strong>virtually certain</strong>\" to be Earth's <strong>hottest year on record</strong>, likely by a large margin.</li>\n<li>It expects the global average to be about <strong>1.7°C</strong> above the <strong>1850–1900</strong> average (range <strong>1.58–1.82°C</strong>), well past the current record of <strong>1.55°C</strong> set in <strong>2024</strong>.</li>\n<li>A big reason is <strong>El Niño</strong>, a natural warming of the Pacific Ocean that releases extra heat into the air. The current one is the <strong>strongest ever measured</strong>.</li>\n<li>Even without El Niño, 2027 would rank among the warmest years because of <strong>greenhouse gases</strong> from burning fossil fuels.</li>\n<li><strong>November 2026</strong> was already the first month on record to average more than <strong>2°C</strong> above pre-industrial levels.</li>\n</ul>",
+     "whyHtml": "The Paris Agreement aims to limit warming to 1.5°C over the long run, and the world is now regularly overshooting it.",
+     "noteHtml": "",
+     "sourceHtml": "Source: Met Office, December 10, 2026; ITV News / Irish Examiner, December 10, 2026"
+    },
+    {
+     "id": "2026-12-16-economics",
+     "topic": "Economics",
+     "title": "Japan's Big Factories Most Upbeat in Decades",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>The <strong>Tankan</strong>, a quarterly survey of thousands of Japanese companies by the <strong>Bank of Japan</strong> (BOJ), came out on <strong>December 14</strong>.</li>\n<li>Mood among <strong>large manufacturers</strong> rose to <strong>+27</strong> from <strong>+24</strong> in September. The score is the share of firms saying business is good minus those saying it is bad, and +27 is reported as the <strong>highest in about 35 years</strong>.</li>\n<li>Firms appear to have weathered the recent <strong>sell-off in AI-related stocks</strong>, and an earlier Reuters poll had pointed to a dip.</li>\n<li>Companies expect prices to rise about <strong>2.5%</strong> over the next year, slightly lower than their <strong>2.6%</strong> forecast in September.</li>\n<li>The BOJ's interest rate is <strong>1.25%</strong>, and its next decision is due <strong>Friday, December 18</strong>. Strong business confidence makes it easier for the bank to keep <strong>raising rates</strong>.</li>\n</ul>",
+     "whyHtml": "Japan is the world's fourth-largest economy, and higher Japanese rates can shift money, currencies and borrowing costs around the globe.",
+     "noteHtml": "",
+     "sourceHtml": "Source: Bank of Japan, December 14, 2026; Business Today Malaysia / StockAnalysis, December 14, 2026; Reuters via investingLive, December 2026"
+    }
+   ]
+  },
   {
    "date": "2026-12-15",
    "label": "Tuesday, 15 December 2026",

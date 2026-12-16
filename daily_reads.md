@@ -1,5 +1,64 @@
 # Daily Immersive Read Log
 
+## 2026-12-16
+
+### Topic: AI Technology
+
+**WhatsApp Shuts Out Rival AI Assistants**
+
+- From **December 14**, Meta began blocking **general-purpose AI assistants** made by other companies from WhatsApp's **Business API** (the tool companies use to run chatbots inside the app) in the **US, India** and most other countries.
+- The first well-known casualty is **Instinct**, a personal AI agent you text like a contact. It has launched its **own app** and is moving to **Signal, Telegram and RCS** text messaging.
+- Meta's own assistants, **Meta AI** and the agent **Muse**, stay inside WhatsApp. Ordinary business chatbots, like a shop answering customer questions, are not affected.
+- Rivals still work in **Europe, Brazil and Turkey**, where competition regulators ordered Meta to keep the door open. On **December 9**, the UK's **Competition and Markets Authority** opened its own investigation and may force access there too.
+
+**Why it matters:** Whoever controls the apps billions of people already use can decide which AI assistants they meet, so regulators are treating access as a fair-competition issue.
+
+*Source: TechCrunch, December 10, 2026; Notebookcheck / 24/7 Wall St., December 11, 2026*
+
+### Topic: Geopolitics
+
+**Europe's Missile Shield Coalition Meets in Paris**
+
+- On **December 16**, France's President **Macron** hosts the **Anti-Ballistic Missile Coalition** in Paris, with Ukraine's President **Zelensky** expected to attend.
+- The coalition was founded on **July 13, 2026** by **Ukraine and nine European countries**: Denmark, France, Germany, Italy, the Netherlands, Norway, Spain, Sweden and the UK. Its aim is a shared European defence against **ballistic missiles**, which fly very high and fast and are much harder to stop than drones.
+- A key project is **Freyja**, a Ukrainian-led interceptor system that Kyiv hopes can one day rival the American-made **Patriot**.
+- The meeting follows weeks of heavier **Russian missile strikes** on Ukrainian cities and power plants, which have strained Ukraine's supply of interceptors.
+- Russia has dismissed the group as a "coalition of warmongers."
+
+**Why it matters:** Europe is trying to build its own missile defence rather than depend on scarce US systems, a test of how far it can protect itself.
+
+*Source: Reuters via The Star, December 10–11, 2026; Kyiv Independent, December 10, 2026; Al Jazeera, July 14, 2026*
+
+### Topic: Environment
+
+**2027 Forecast to Be Hottest Year Yet**
+
+- On **December 10**, the UK's weather service, the **Met Office**, said 2027 is "**virtually certain**" to be Earth's **hottest year on record**, likely by a large margin.
+- It expects the global average to be about **1.7°C** above the **1850–1900** average (range **1.58–1.82°C**), well past the current record of **1.55°C** set in **2024**.
+- A big reason is **El Niño**, a natural warming of the Pacific Ocean that releases extra heat into the air. The current one is the **strongest ever measured**.
+- Even without El Niño, 2027 would rank among the warmest years because of **greenhouse gases** from burning fossil fuels.
+- **November 2026** was already the first month on record to average more than **2°C** above pre-industrial levels.
+
+**Why it matters:** The Paris Agreement aims to limit warming to 1.5°C over the long run, and the world is now regularly overshooting it.
+
+*Source: Met Office, December 10, 2026; ITV News / Irish Examiner, December 10, 2026*
+
+### Topic: Economics
+
+**Japan's Big Factories Most Upbeat in Decades**
+
+- The **Tankan**, a quarterly survey of thousands of Japanese companies by the **Bank of Japan** (BOJ), came out on **December 14**.
+- Mood among **large manufacturers** rose to **+27** from **+24** in September. The score is the share of firms saying business is good minus those saying it is bad, and +27 is reported as the **highest in about 35 years**.
+- Firms appear to have weathered the recent **sell-off in AI-related stocks**, and an earlier Reuters poll had pointed to a dip.
+- Companies expect prices to rise about **2.5%** over the next year, slightly lower than their **2.6%** forecast in September.
+- The BOJ's interest rate is **1.25%**, and its next decision is due **Friday, December 18**. Strong business confidence makes it easier for the bank to keep **raising rates**.
+
+**Why it matters:** Japan is the world's fourth-largest economy, and higher Japanese rates can shift money, currencies and borrowing costs around the globe.
+
+*Source: Bank of Japan, December 14, 2026; Business Today Malaysia / StockAnalysis, December 14, 2026; Reuters via investingLive, December 2026*
+
+---
+
 ## 2026-12-15
 
 ### Topic: AI Technology
