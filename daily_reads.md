@@ -1,5 +1,67 @@
 # Daily Immersive Read Log
 
+## 2026-12-28
+
+### Topic: AI Technology
+
+**Dutch Court Halts Meta Smart Glasses Sales**
+
+- On **December 24**, a court in Amsterdam ordered Meta to **immediately stop selling** its camera-equipped **AI smart glasses** in the Netherlands.
+- Consumer group **Consumentenbond** and digital rights groups **Offlimits** and **The Firewall** brought the case. The judges found it "sufficiently plausible" that the glasses are used to film people **without their noticing**.
+- Part of the problem is the design: they look like **ordinary glasses**, and the court said the small light that signals recording is not clear enough.
+- Meta is also barred from using recordings of people living in the Netherlands to **train its AI models**.
+- From **January 18**, breaking the order costs **€100,000 a day**, up to **€10 million**. Meta says the court misjudged its privacy protections and it will **appeal**. The ruling is **interim**, meaning it is not the final word.
+
+**Why it matters:** AI is moving from phones into things we wear, and this is one of the toughest rulings yet on whether bystanders' privacy should limit what companies can sell.
+
+*Source: Al Jazeera / TechCrunch / Associated Press, December 24, 2026*
+
+### Topic: Geopolitics
+
+**Iraq on Highest Alert After Militia Threat**
+
+- On **December 26**, Iraq put its security forces on **maximum alert** after **Kataib Hezbollah**, a powerful Iran-backed armed group, told people living near the **US embassy in Baghdad** to move at least **250 metres** away.
+- The group accused Prime Minister **Ali al-Zaidi** of arresting its members. It also urged customers to pull money from a bank it links to him.
+- Zaidi, seen as one of Iraq's most **pro-US leaders** since 2003, has pledged to make militias **hand their weapons to the state**. Security officials say these groups have about **50,000 fighters** between them.
+- On **December 27**, the group told its fighters to **hold off until further orders**, while staying ready. Mediation continues, but sources reported **no breakthrough**.
+- Iran's foreign minister, **Abbas Araghchi**, called for calm and offered to help mediate.
+
+**Why it matters:** Iraq sits between two rivals, the US and Iran. A clash in Baghdad could pull both in and widen a conflict that has already disrupted the region and its oil.
+
+*Source: Reuters via The Spokesman-Review, December 26, 2026; The National, December 27, 2026*
+
+### Topic: Environment
+
+**Fossil Fuel Emissions Dip in 2026**
+
+- Year-end reviews are highlighting a rare bright spot: carbon dioxide (CO2) from **fossil fuels** is projected to **fall 0.4%** in 2026, to **38.2 billion tonnes**, after growing more than 1% in 2025.
+- The estimate comes from the **Global Carbon Budget**, a yearly scientific tally published in November. **Oil** emissions fell about **1.9%** and gas **0.3%**, while **coal rose 0.6%**.
+- One reason is more **solar and wind power**. Another is less welcome: the **Iran conflict** disrupted oil supplies, so that drop may not last.
+- Cleaner technology kept spreading. Nearly **20 million** new **electric vehicles** hit the road this year, and US clean energy installations are heading for a record **89 gigawatts**.
+- The catch: counting **deforestation** and other land changes, **total CO2 still rose**, to about **43.3 billion tonnes** from 42.8 billion.
+
+**Why it matters:** Emissions must fall steadily, not just dip, to slow warming. At today's pace, the world has under four years before it uses up the CO2 allowance for an even chance of staying below 1.5°C.
+
+*Source: Bloomberg via Business Standard, December 26, 2026; CSIRO / Global Carbon Project, November 2026*
+
+### Topic: Economics
+
+**US Core Inflation Hits Three-Year High**
+
+- US prices rose **3.8%** in the year to November, the government reported on **December 23**. That is slightly below October's **3.9%** but nearly double the **2%** target of the **Federal Reserve** (the Fed, America's central bank).
+- **Core inflation**, which leaves out jumpy food and energy prices, climbed to **3.4%**, the highest since **November 2023**.
+- There was some relief: prices rose just **0.1%** from October to November as **gasoline got cheaper**.
+- Shoppers have not slowed down. Consumer spending grew **0.4%** in November, and the economy expanded at a strong **4.3%** annual pace from July to September.
+- The Fed raised its key interest rate to **4.00–4.25%** on December 9 and signalled more increases in 2027. Its next decision is due **January 27**.
+
+**Why it matters:** When core inflation keeps climbing, price rises are spreading beyond fuel. That could keep US rates high, making loans costlier and affecting currencies and borrowing worldwide.
+
+**Jargon note:** These figures use the *PCE price index*, the Fed's preferred measure of what consumers pay.
+
+*Source: StockAnalysis, December 23, 2026; Transport Topics, December 2026*
+
+---
+
 ## 2026-12-16
 
 ### Topic: AI Technology
