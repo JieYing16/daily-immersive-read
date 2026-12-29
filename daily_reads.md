@@ -1,5 +1,65 @@
 # Daily Immersive Read Log
 
+## 2026-12-29
+
+### Topic: AI Technology
+
+**US Set to Tighten AI Chip Exports**
+
+- On **December 27**, President **Trump** said he will not sign the **Export Controls Modernization Act**, but will let it take effect anyway. A US bill can become law **without a signature** if the president does not veto it in time, here on **January 1**.
+- It bars sales to China of the most powerful **AI chips**, the processors used to train and run AI. That effectively rules out **Nvidia's** higher-end **Blackwell** chips. Older ones such as the **H200** could still be licensed.
+- Exporters will need ways to check that chips have not ended up in **unauthorized places**, a response to anger in Congress over Nvidia technology reaching China.
+- The limits on chip power cannot be revised for at least **18 months**.
+- Congress passed the bill **unanimously**. Trump called it "**ridiculous**" and says it harms ties with China. Beijing has warned it will **retaliate**.
+
+**Why it matters:** Advanced chips decide who can build the strongest AI. Writing the limits into law makes them harder for any president to trade away, but could reignite a US–China trade fight.
+
+*Source: Associated Press via PBS News / US News, December 27, 2026; Tom's Hardware, December 2026*
+
+### Topic: Geopolitics
+
+**US Bombs Havana Shipyard, Cuba Cuts Ties**
+
+- Early on **December 28**, US **F-35 fighter jets** struck a naval shipyard in **Havana**, Cuba's capital. Cuba's President **Miguel Díaz-Canel** said **one person was injured**.
+- President **Trump** said the site was building and testing **attack drones** that posed a "direct threat" to the US. The Associated Press reported that he gave **no evidence** for this, and some weapons experts doubt it.
+- Díaz-Canel called the claims "slanderous and false." Cuba **cut diplomatic ties** and ordered US diplomats to leave.
+- UN chief **António Guterres** called the strike a violation of **international law**, and **China** condemned it. Some Republicans from south Florida praised it.
+- Trump said "**we're not finished**," though he also said more talks were planned. Democrats in Congress want a vote to **limit his power** to continue military action.
+
+**Why it matters:** Cuba lies only about 90 miles from Florida. Open conflict there could unsettle the whole region and strain US relations with Cuba's partners, including China.
+
+*Source: PBS News, December 28, 2026; Associated Press via WTOP, December 28, 2026; Al Jazeera, December 29, 2026*
+
+### Topic: Environment
+
+**Climate Change Worsened Most 2026 Disasters Studied**
+
+- **World Weather Attribution** (WWA), a network of scientists that checks how far climate change shapes extreme weather, published its yearly report on **December 29**.
+- It studied **24 events** in depth and found climate change made **19** of them more severe or more likely. **Two** were inconclusive, and **three** showed no evidence of a change.
+- One striking case: the hot, dry weather behind July's **wildfires in central Spain** is now at least **20 times more likely** than before industrial times.
+- **El Niño**, a natural warming of the Pacific Ocean, played a part, but many of the worst disasters had **little or no link** to it.
+- **Human choices** also raised the toll, such as building on steep hillsides in **Brazil** and clearing forests in **Assam, India**.
+
+**Why it matters:** Knowing what drives a disaster helps people prepare. The report suggests two jobs at once: cutting fossil fuel use, and building in safer places.
+
+*Source: Al Jazeera, December 29, 2026; Mongabay, December 2026*
+
+### Topic: Economics
+
+**Weak Yen Pushes Japan Toward Higher Rates**
+
+- On **December 28**, the **Bank of Japan** (BOJ) released a summary of the debate behind its **December 18** decision to raise its interest rate to **1.5%**, the highest in **31 years**.
+- A big worry was the **weak yen**, then near a four-month low. A weaker currency makes **imported goods** cost more, and one member said waiting carried "**considerable risk**."
+- The board was split **7–2**. The two who disagreed wanted to wait, pointing to **soft consumer spending** and falling share prices.
+- The economy is fragile: it **shrank at a 0.8% annual pace** from July to September. One member said rates might even need to be **cut** if the recovery fades.
+- Economists polled by Reuters expect **1.75%** by the end of March. The next decision is due **January 22**.
+
+**Why it matters:** For decades, investors borrowed cheaply in Japan to invest elsewhere. As Japanese rates climb, some of that money may head home, affecting markets worldwide.
+
+*Source: Reuters via The Edge Malaysia, December 28, 2026; investingLive, December 28, 2026*
+
+---
+
 ## 2026-12-28
 
 ### Topic: AI Technology

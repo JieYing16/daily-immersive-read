@@ -1,6 +1,52 @@
 {
- "generated": "2026-12-28T23:38:04",
+ "generated": "2026-12-29T18:05:05",
  "days": [
+  {
+   "date": "2026-12-29",
+   "label": "Tuesday, 29 December 2026",
+   "entries": [
+    {
+     "id": "2026-12-29-ai-technology",
+     "topic": "AI Technology",
+     "title": "US Set to Tighten AI Chip Exports",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>On <strong>December 27</strong>, President <strong>Trump</strong> said he will not sign the <strong>Export Controls Modernization Act</strong>, but will let it take effect anyway. A US bill can become law <strong>without a signature</strong> if the president does not veto it in time, here on <strong>January 1</strong>.</li>\n<li>It bars sales to China of the most powerful <strong>AI chips</strong>, the processors used to train and run AI. That effectively rules out <strong>Nvidia's</strong> higher-end <strong>Blackwell</strong> chips. Older ones such as the <strong>H200</strong> could still be licensed.</li>\n<li>Exporters will need ways to check that chips have not ended up in <strong>unauthorized places</strong>, a response to anger in Congress over Nvidia technology reaching China.</li>\n<li>The limits on chip power cannot be revised for at least <strong>18 months</strong>.</li>\n<li>Congress passed the bill <strong>unanimously</strong>. Trump called it \"<strong>ridiculous</strong>\" and says it harms ties with China. Beijing has warned it will <strong>retaliate</strong>.</li>\n</ul>",
+     "whyHtml": "Advanced chips decide who can build the strongest AI. Writing the limits into law makes them harder for any president to trade away, but could reignite a US–China trade fight.",
+     "noteHtml": "",
+     "sourceHtml": "Source: Associated Press via PBS News / US News, December 27, 2026; Tom's Hardware, December 2026"
+    },
+    {
+     "id": "2026-12-29-geopolitics",
+     "topic": "Geopolitics",
+     "title": "US Bombs Havana Shipyard, Cuba Cuts Ties",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>Early on <strong>December 28</strong>, US <strong>F-35 fighter jets</strong> struck a naval shipyard in <strong>Havana</strong>, Cuba's capital. Cuba's President <strong>Miguel Díaz-Canel</strong> said <strong>one person was injured</strong>.</li>\n<li>President <strong>Trump</strong> said the site was building and testing <strong>attack drones</strong> that posed a \"direct threat\" to the US. The Associated Press reported that he gave <strong>no evidence</strong> for this, and some weapons experts doubt it.</li>\n<li>Díaz-Canel called the claims \"slanderous and false.\" Cuba <strong>cut diplomatic ties</strong> and ordered US diplomats to leave.</li>\n<li>UN chief <strong>António Guterres</strong> called the strike a violation of <strong>international law</strong>, and <strong>China</strong> condemned it. Some Republicans from south Florida praised it.</li>\n<li>Trump said \"<strong>we're not finished</strong>,\" though he also said more talks were planned. Democrats in Congress want a vote to <strong>limit his power</strong> to continue military action.</li>\n</ul>",
+     "whyHtml": "Cuba lies only about 90 miles from Florida. Open conflict there could unsettle the whole region and strain US relations with Cuba's partners, including China.",
+     "noteHtml": "",
+     "sourceHtml": "Source: PBS News, December 28, 2026; Associated Press via WTOP, December 28, 2026; Al Jazeera, December 29, 2026"
+    },
+    {
+     "id": "2026-12-29-environment",
+     "topic": "Environment",
+     "title": "Climate Change Worsened Most 2026 Disasters Studied",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li><strong>World Weather Attribution</strong> (WWA), a network of scientists that checks how far climate change shapes extreme weather, published its yearly report on <strong>December 29</strong>.</li>\n<li>It studied <strong>24 events</strong> in depth and found climate change made <strong>19</strong> of them more severe or more likely. <strong>Two</strong> were inconclusive, and <strong>three</strong> showed no evidence of a change.</li>\n<li>One striking case: the hot, dry weather behind July's <strong>wildfires in central Spain</strong> is now at least <strong>20 times more likely</strong> than before industrial times.</li>\n<li><strong>El Niño</strong>, a natural warming of the Pacific Ocean, played a part, but many of the worst disasters had <strong>little or no link</strong> to it.</li>\n<li><strong>Human choices</strong> also raised the toll, such as building on steep hillsides in <strong>Brazil</strong> and clearing forests in <strong>Assam, India</strong>.</li>\n</ul>",
+     "whyHtml": "Knowing what drives a disaster helps people prepare. The report suggests two jobs at once: cutting fossil fuel use, and building in safer places.",
+     "noteHtml": "",
+     "sourceHtml": "Source: Al Jazeera, December 29, 2026; Mongabay, December 2026"
+    },
+    {
+     "id": "2026-12-29-economics",
+     "topic": "Economics",
+     "title": "Weak Yen Pushes Japan Toward Higher Rates",
+     "mins": 1,
+     "bodyHtml": "<ul>\n<li>On <strong>December 28</strong>, the <strong>Bank of Japan</strong> (BOJ) released a summary of the debate behind its <strong>December 18</strong> decision to raise its interest rate to <strong>1.5%</strong>, the highest in <strong>31 years</strong>.</li>\n<li>A big worry was the <strong>weak yen</strong>, then near a four-month low. A weaker currency makes <strong>imported goods</strong> cost more, and one member said waiting carried \"<strong>considerable risk</strong>.\"</li>\n<li>The board was split <strong>7–2</strong>. The two who disagreed wanted to wait, pointing to <strong>soft consumer spending</strong> and falling share prices.</li>\n<li>The economy is fragile: it <strong>shrank at a 0.8% annual pace</strong> from July to September. One member said rates might even need to be <strong>cut</strong> if the recovery fades.</li>\n<li>Economists polled by Reuters expect <strong>1.75%</strong> by the end of March. The next decision is due <strong>January 22</strong>.</li>\n</ul>",
+     "whyHtml": "For decades, investors borrowed cheaply in Japan to invest elsewhere. As Japanese rates climb, some of that money may head home, affecting markets worldwide.",
+     "noteHtml": "",
+     "sourceHtml": "Source: Reuters via The Edge Malaysia, December 28, 2026; investingLive, December 28, 2026"
+    }
+   ]
+  },
   {
    "date": "2026-12-28",
    "label": "Monday, 28 December 2026",
